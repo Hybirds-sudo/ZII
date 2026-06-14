@@ -1,0 +1,13 @@
+# Large market data (495MB+) — never commit
+data/
+*.parquet
+
+# Build artifacts / logs
+*.ex5
+*.log
+compile.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
